@@ -1,0 +1,15 @@
+name: weather
+description: Look up current weather for a location
+category: data
+tags: [weather, api, external]
+parameters:
+  type: object
+  properties:
+    location:
+      type: string
+      description: City name or coordinates
+    units:
+      type: string
+      enum: [celsius, fahrenheit]
+      description: Temperature units
+  required: [location]

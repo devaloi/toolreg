@@ -1,0 +1,18 @@
+name: calculator
+description: Perform basic arithmetic operations
+category: math
+tags: [math, compute, arithmetic]
+parameters:
+  type: object
+  properties:
+    operation:
+      type: string
+      enum: [add, subtract, multiply, divide]
+      description: The arithmetic operation to perform
+    a:
+      type: number
+      description: First operand
+    b:
+      type: number
+      description: Second operand
+  required: [operation, a, b]
