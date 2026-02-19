@@ -1,0 +1,11 @@
+name: valid-tool
+description: A valid test tool
+category: testing
+tags: [test, valid]
+parameters:
+  type: object
+  properties:
+    input:
+      type: string
+      description: Test input
+  required: [input]
