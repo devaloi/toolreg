@@ -10,7 +10,7 @@ linters:
     - gocritic
     - revive
 
-linters-settings:
+settings:
   revive:
     rules:
       - name: exported
