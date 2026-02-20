@@ -1,6 +1,7 @@
 # toolreg
 
-[![Go](https://img.shields.io/badge/Go-1.26-blue.svg)](https://go.dev/)
+[![CI](https://github.com/devaloi/toolreg/actions/workflows/ci.yml/badge.svg)](https://github.com/devaloi/toolreg/actions/workflows/ci.yml)
+[![Go](https://img.shields.io/badge/Go-1.25-blue.svg)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A JSON Schema-based tool registry for AI agent tool management — register, validate, discover, and invoke tools with schema validation and multi-format export.
