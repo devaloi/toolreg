@@ -9,13 +9,12 @@ linters:
     - ineffassign
     - gocritic
     - revive
-
-settings:
-  revive:
-    rules:
-      - name: exported
-        arguments:
-          - disableStutteringCheck
+  settings:
+    revive:
+      rules:
+        - name: exported
+          arguments:
+            - disableStutteringCheck
 
 formatters:
   enable:
